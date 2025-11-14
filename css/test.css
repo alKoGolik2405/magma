@@ -1,0 +1,351 @@
+.wopr label input{
+    display:none !important;
+
+}
+.custom_radio{
+    width: 23px;
+    height: 23px;
+    min-width: 23px;
+    border: 2px solid rgba(66, 80, 106, 0.86);
+    border-radius: 8px;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.wopr label:has(input:checked) .custom_radio::after {
+    content: "✔";
+    color: var(--red);
+    display: block;
+    position: relative;
+}
+
+
+.n_main_title {
+    font-size: clamp(20px,4vw,65px);
+    width: 95%;
+}
+
+.n_kviz {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* height: 100vh; */
+    overflow-y: hidden;
+}
+
+.n_slider_kviz {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    /* overflow-x: hidden; */
+    position: relative;
+/*    margin: 5vh 0 10vh;*/
+    margin: 1vh 0 4vh;
+}
+
+.slide {
+    flex: 0 0 100%;
+    display: flex;
+    justify-content: center;
+/*    align-items: center;*/
+    position: absolute;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    margin-bottom: 50px;
+    pointer-events: none;
+}
+
+.slide:not(:first-child) {
+    align-items: flex-start;
+}
+
+.slide:last-child {
+    align-items: center !important;
+}
+
+.slide.active {
+    opacity: 1;
+    z-index: 1;
+    position: relative;
+    pointer-events: auto;
+
+/*    align-items: center;*/
+}
+
+.slide-content,
+.slide-image {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.slide-image img {
+    border-radius: 8px;
+}
+
+.progress-container {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    margin-bottom: 100px;
+}
+
+.progress-count {
+    font-family: "Philosopher", sans-serif;
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 100%;
+    color: #00050e;
+}
+
+.progress-bar {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+}
+
+.progress-step {
+    height: 22px;
+    aspect-ratio: 1;
+    background-color: #D9D9D9;
+    border-radius: 50%;
+    z-index: 1;
+    transition: background-color 0.5s ease;
+    pointer-events: none;
+    cursor: pointer;
+}
+
+.progress-step.active {
+    background-color: #009700;
+    pointer-events: auto;
+}
+
+.progress-bar-line {
+    flex-grow: 1;
+    height: 2px;
+    width: 7%;
+    background-color: #D9D9D9;
+    transition: background-color 0.5s ease;
+}
+
+.progress-bar-line.active {
+    background-color: #009700;
+}
+
+.all_choice {
+    display: flex;
+    flex-direction: column;
+    width: 87%;
+    align-items: start;
+    gap: 28px;
+    padding-left: 5px;
+}
+
+.all_choice label {
+    justify-content: flex-start;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 140%;
+    color: #00050e;
+}
+
+.all_choice input {
+    margin-right: 16px;
+}
+
+.n_h1 {
+    font-size: clamp(20px, 2vw, 36px);
+    margin-bottom: 40px;
+    width: 85%;
+}
+
+.n_kviz_text {
+    font-size: clamp(12px,4vw,20px);
+    padding: 48px 0px 52px;
+    width: 75%;
+    color: #42506a;
+}
+
+.n_all_button {
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.first_button {
+    margin-top: 50px;
+}
+
+/*.btn-next {
+    background: #D9D9D9;
+}*/
+
+.disabled {
+    background: #D9D9D9;
+}
+
+.slide-image img {
+    aspect-ratio: 16/11;
+    width: 100%;
+
+}
+
+.n_counter-container {
+    display: none;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    font-size: 48px;
+    color: white;
+    filter: drop-shadow(0px 0px 9px #000);
+}
+
+.last-step {
+    border: 5px solid darkgray;
+    box-sizing: content-box;
+}
+
+@media screen and (max-width: 1400px) {
+    .n_h1 {
+        width: 95%;
+    }
+
+    .big_bottom {
+        width: 145px !important;
+        height: 40px !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+#gallari_1 {
+    margin-top: 95px;
+}
+@media screen and (max-width: 715px) {
+    .progress-container {
+        display: none !important;
+    }
+
+    .slide {
+        flex-direction: column;
+    }
+
+    .slide-content {
+        order: 2;
+    }
+
+    .slide-image {
+        order: 1;
+        position: relative;
+    }
+
+    .slide-image img {
+        aspect-ratio: 4/3;
+        width: 100%;
+    }
+
+    .n_main_img img {
+        aspect-ratio: 7/8;
+    }
+
+    .n_counter-container {
+        display: block;
+    }
+
+    .n_counter-container span.btn-prev,
+    .n_counter-container span.btn-next {
+        cursor: pointer;
+    }
+
+    .button.btn-next, .button.btn-prev {
+        display: none;
+    }
+
+    .disabled {
+        background: none;
+    }
+
+    .n_h1 {
+        margin: 24px 0;
+    }
+
+    .n_main_title {
+        margin-top: 26px;
+        width: 100%;
+    }
+
+    .n_kviz_text {
+        padding: 8px 0px 20px;
+        width: 100%;
+    }
+
+    .n_mobile_count {
+        font-family: "Philosopher", sans-serif;
+        font-weight: 700;
+        font-size: 50px;
+        line-height: 100%;
+        color: #fff;
+    }
+
+    #gallari_1 {
+        margin-top: 75px;
+    }
+
+}
+
+
+
+.text_on_form {
+    font-family: "Inter", sans-serif;
+font-weight: 500;
+font-size: 18px;
+line-height: 140%;
+color: #00050e;
+margin-bottom: 27px;
+width: 80%;
+}
+
+.n_form_feedback {
+display: flex;
+    flex-direction: column;
+    width: 81%;
+}
+
+.n_form_feedback .fosKontact_body_inputMask {
+    max-width: none;
+}
+
+.n_form_button_and_politica {
+    display: flex;
+}
+
+@media screen and (max-width: 1200px) {
+    .n_form_button_and_politica {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 715px) {
+    .n_form_feedback {
+        width: 100%;
+    }
+}
+@media only screen and (max-width: 480px){
+    .n_slider_kviz {
+        margin: 0;
+
+    }
+    .slide{
+        margin: 0;
+    }
+    .n_all_button:has(.button.btn-next){
+        margin: 0;
+
+    }
+}

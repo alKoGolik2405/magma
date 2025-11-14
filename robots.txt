@@ -1,0 +1,15 @@
+User-agent: *
+
+Allow: /
+Disallow: /bloc
+Disallow: /js
+Disallow: /css
+Disallow: /scss
+Disallow: /connect
+Disallow: /classes
+Disallow: /data
+Disallow: /pages
+Disallow: /options.php
+Sitemap: https://magmasimbirsk.ru/sitemap.xml
+Host: magmasimbirsk.ru
+

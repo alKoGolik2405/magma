@@ -1,0 +1,336 @@
+.header {
+    /* height: 140px; */
+    height: 112px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99999;
+    width: 100%;
+    transition: 300ms;
+    padding: 16px 0px;
+    backdrop-filter: blur(4px);
+    background: rgba(255, 255, 255, 0.8);
+}
+.scrol {
+    background: #fff;
+}
+.header.scrol {
+    height: 60px;
+    border: 1px solid #eee;
+}
+.header.scrol .header_logo {
+    max-height: 49px;
+    width: auto;
+    transition: 300ms;
+}
+.header_logo:hover {
+    transform: scale(1.1);
+}
+.header.scrol .header_logo:hover {
+    transform: scale(1.1);
+}
+.header .container {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+.header_logo {
+    /* max-width: 120px;
+    max-height: 101px; */
+    width: 94px;
+    height: 80px;
+    transition: 300ms;
+
+    content: url(/img/logoBleac.png);
+}
+.scrol .header_logo {
+    content: url(/img/logoBleac.png);
+}
+.header-list {
+    display: flex;
+    gap: 3vw;
+    width: 100%;
+    justify-content: flex-start;
+}
+.scrol .header-list{
+    /* justify-content: space-around; */
+    margin-left: 3vh;
+}
+.header-list_link,
+.menu,
+.header_tel {
+    font-size: clamp(12px, 1vw + 4px, 22px);
+    text-wrap: nowrap;
+    font-weight: 400;
+    line-height: 29px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--blac);
+}
+.header_hMenu{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.header-body{
+    width: 92%;
+}
+.header_title{
+    margin-bottom: 15px;
+    font-size: clamp(12px, 1vh + 5px, 30px);
+}
+.scrol .header_title{
+    display: none;
+}
+.selectsH::before{
+    content: "";
+    position: absolute;
+    right: -13px;
+    top: 9px;
+    width: 5px;
+    height: 5px;
+    display: block;
+    border: 2px solid var(--blac);
+    border-top: none;
+    border-left: none;
+    transition:transform 300ms;
+    transform: rotate(45deg);
+}
+.selectsH:hover::before{
+    top: 10px;
+    transform: rotate(224deg);
+
+}
+.scrol .header-list_link,
+.scrol .menu {
+    color: var(--blac);
+}
+
+.header_menu_list {
+    position: fixed;
+    z-index: 99999;
+    right: 0;
+    top: 0;
+    width: 0%;
+    height: 100vh;
+    background: var(--lightGrey);
+    transition: 300ms;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 48px;
+    overflow: hidden;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.header_menu_list.active {
+    width: 100%;
+}
+.header_menu_list_items {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0px, 1vb, 15px);
+    align-items: center;
+}
+.header_menu_list_items .header-list_link {
+    font-size: 25px;
+    padding: 10px 30px;
+}
+.header_menu_list-exit {
+    color: var(--red);
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    cursor: pointer;
+}
+/* menu */
+.header_menu {
+    display: none;
+    height: 60px;
+    width: 60px;
+}
+hr {
+    text-decoration: none;
+    color: #00050e;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.header_menu-bloc {
+    cursor: pointer;
+}
+.header_menu-item {
+    fill: #00050e;
+    transition: 300ms;
+}
+.header_menu-item.active {
+    fill: #f13b2f;
+}
+.header_menu-line {
+    transition: 300ms;
+}
+.header_menu-bloc:hover .header_menu-line {
+    stroke: #f13b2f;
+}
+.header_menu-bloc:hover .header_menu-item {
+    fill: #f13b2f;
+}
+
+.slider_menu_list_item {
+    display: inline-block;
+    /* margin-right: 10px; */
+}
+.slider_menu_list_item input[type="radio"] {
+    display: none;
+}
+.slider_menu_list_item label {
+    display: inline-block;
+    cursor: pointer;
+    line-height: 34px;
+    border: 1px solid #999;
+    border-radius: 6px;
+    user-select: none;
+}
+
+/* Checked */
+.slider_menu_list_item input[type="radio"]:checked + label {
+    background: #ffe0a6;
+}
+
+/* Hover */
+.slider_menu_list_item label:hover {
+    color: #666;
+}
+
+/* Disabled */
+.slider_menu_list_item input[type="radio"]:disabled + label {
+    background: #efefef;
+    color: #666;
+}
+
+.header-list_link,
+.menu {
+    position: relative;
+}
+.header.scrol .header_menu-bloc,
+.header.scrol .header_menu {
+    width: 40px;
+    height: 40px;
+}
+.header.scrol .header-list_link,
+.menu {
+    transition: 300ms;
+}
+.header-list_link:hover::after,
+.menu:hover :after,
+.header_tel:hover::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    height: 3px;
+    width: 100%;
+    transition: 300ms;
+    animation: aff 0.5s linear;
+    background: #a1adbf;
+}
+.header_tel:hover::after {
+    bottom: -2px;
+}
+.header_tel {
+    position: relative;
+    font-weight: 800;
+
+    
+}
+.ht{
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+
+.ht_box {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+@keyframes aff {
+    0% {
+        width: 0%;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+.link_katalog_bigBox {
+    position: relative;
+}
+
+.link_katalog_minBox {
+    position: absolute;
+    top: 100%;
+    left: -58px;
+    background: #fff;
+    z-index: 99;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transition: 300ms;
+    max-height: 0vh;
+    overflow: hidden;
+    margin-top: 10px;
+}
+.link_katalog_bigBox:hover .link_katalog_minBox {
+    background: #fff;
+    z-index: 99;
+    display: flex;
+    flex-direction: column;
+    opacity: 1;
+    transition: 300ms;
+    overflow: hidden;
+    visibility: visible;
+    opacity: 1;
+    max-height: 100vh;
+    border: 1px solid #eee;
+    box-shadow: 5px 5px 16px -2px #00000021;
+}
+.link_katalog_minBox .header-list_link {
+    font-size: clamp(10px, 1.5vw, 16px);
+    line-height: 100%;
+    text-wrap: nowrap;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+}
+.link_katalog_minBox .header-list_link span {
+    background: #009700;
+    color: #fff;
+    height: 25px;
+    width: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.link_katalog_minBox .header-list_link:hover::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0px;
+    height: 100%;
+    width: 100%;
+    animation: aff 0.2s linear;
+    background: #eee;
+    z-index: -1;
+}
+@media only screen and (max-width: 480px) {
+    p.header_title {
+        display: none;
+    }
+}

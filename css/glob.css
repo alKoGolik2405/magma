@@ -1,0 +1,399 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inter';
+}
+body{
+    /* background: #f9f9f9; */
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus,
+.texteditor:focus {
+    outline: none !important;
+}
+
+:root{
+    --f:#fff;
+    --blac:#00050E;
+    --red:#F13B2F;
+    --redBleac: #D12C36;
+    --grey:#D6DBE3;
+    --grin:#057C6E;
+    --sinBleac:#42506A;
+    --lightGrey: #EFF3F8;
+    --fonSB:#EFF3F8;
+    
+}
+.flex_center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1, .h1{
+    font-family: 'Philosopher';
+    font-weight: bold;
+
+    font-size: clamp(25px, 6vw + 4px, 65px);
+    line-height: 100%;
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--blac);
+    line-height: 100%;
+}
+h3{
+    font-size: clamp(14px, 1vw + 8px, 22px);
+    font-weight: 600;
+    line-height: 25px;
+    letter-spacing: 0em;
+    text-align: left;
+
+}
+h2{
+    font-family: "Philosopher";
+    font-size: clamp(36px, 4vw, 72px);
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--blac);
+
+}
+
+h1.titleRoom {
+    font-size: 40px;
+}
+
+.titleBlockRoom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.t16{
+    font-size: clamp(12px, 1.2em, 16px);
+    font-weight: 400;
+    line-height: 120%;
+
+}
+.redColor{
+    font-family: inherit;
+    color: var(--red);
+}
+.container{
+    width: 1600px;
+    margin: 0px auto;
+    /* margin-left:  calc(344px + (464 - 344 ) * ((100vw - 768px) / (1024 - 768))); */
+
+}
+a{
+    text-decoration: none;
+    color: #00050E;
+}
+.t14 a:hover{
+    text-decoration: underline;
+    transition: 300ms;
+}
+.button{
+/*    display: block;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Inter";
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 17px;
+    letter-spacing: 0.02em;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 8px;
+    color: var(--f);
+    text-transform: uppercase;
+    padding: 21px;
+    border: none;
+    width:  274px;
+    height:  60px;
+    background: var(--red);
+    transition: 300ms;
+
+}
+.button:hover{
+    background: var(--redBleac);
+}
+.t14 {
+    font-family: "Inter";
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0em;
+    text-align: justify;
+    transition: 300ms;
+}
+
+.t20 {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    text-align: justify;
+    padding-right: 20px;
+}
+
+.red{
+    color: var(--red) !important;
+}
+.flex{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+
+
+/* fosKontact */
+.fosKontact{
+    position: fixed;
+    width: 100vw;
+    height: 0vh;
+
+    background: #00050e63;
+
+    top: 0;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 99999;
+    transition: 300ms;
+    overflow: hidden;
+}
+.fosKontact.active{
+    height: 100vh;
+
+}
+.fosKontact_body{
+    background: #fff;
+    padding: 42px 110px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    position: relative;
+}
+.fosKontact_body_inputMask{
+    max-width: 268px;
+    max-height: 40px;
+    padding: 11px  19px;
+    border-radius: 8px;
+    border: 1px solid #D6DBE3;
+
+    margin-bottom: 24px;
+}
+.fosKontact_body_title{
+    font-family: "Inter";
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 36px;
+    margin-bottom: 24px;
+
+}
+.fosKontact_body_inputMask input{
+    all: unset;
+    width: 100%;
+    height: 100%;
+
+
+}
+.fosKontact_body_politic{
+    justify-content: start;
+    margin-bottom: 24px;
+
+}
+.fosKontact_body_politic a{
+    color:  #111111;
+    padding-left: 5px;
+    
+}
+.fosKontact_body_politic  a span{
+    color:  #111111;
+    text-decoration: underline;
+    padding-left: 5px;
+    
+}
+.fosKontact_body_politic input{
+    display: none;
+}
+.fosKontact_body_politic>span{
+    width: 20px;
+    height: 20px;
+    border: 1px solid #A1ADBF;
+    border-radius: 6px;
+    margin-right: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    top: 3px;
+}
+.fosKontact_body_politic:has(input:checked)>span::after{
+    content: "✔";
+    color: var(--red);
+}
+.fosKontact_exit{
+    color: var(--red);
+    position: absolute;
+    font-size: 47px;
+    font-weight: bold;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fixed{
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+}
+.politic{
+    margin-top: 150px;
+}
+.politic h3{
+    padding: 50px 0px;
+}
+.politic_text{
+    margin: 50px 0px;
+}
+
+.errorP {
+    margin-top: 160px;
+    
+}
+.errorP p{
+    max-width: 50%;
+    
+}
+.errorP p a{
+   color: var(--redBleac);
+    
+}
+.errorP p a:hover{
+    color: var(--red);
+     text-decoration: underline;
+ }
+.errorP .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 35px;
+    height: 80vh;
+
+    text-align: center;
+}
+.errorP h1{
+    color: var(--red);
+    font-size: 150px;
+    
+}
+
+
+
+
+
+.ani {
+    transition: 1.5s;
+
+}
+/* низ */
+.ani-1{
+    opacity: 0;
+    transform: translateY(20px);
+}
+/* вверх */
+/*.ani-2{
+    opacity: 0;
+    transform: translateY(-20px);
+}*/
+/* лево */
+.ani-3{
+    opacity: 0;
+    transform: translateX(-30px);
+}
+/* право */
+.ani-4{
+    opacity: 0;
+    transform: translateX(30px);
+}
+.ani-5{
+    opacity: 0;
+
+    transform: rotateZ(-3deg);
+}
+.ani-6{
+    opacity: 0;
+    transform: translateX(30px);
+}
+/* выключение */
+.ani-1.show,.ani-2.show,.ani-3.show,.ani-4.show,.ani-5.show  {
+    opacity: 1;
+    transition: all 1.5s;
+    transform: translateY(0%);
+}
+
+
+.header_menu_list  .footer_nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 90%;
+    /* padding-top: 30px; */
+    align-items: center;
+}
+.bron_body .kvartir_planirov_chek {
+    max-height: 500px;
+}
+
+.newPodezd {
+    margin-left: 40px;
+}
+
+.podezdList {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 110px;
+}
+
+.podezdInfo {
+    width: 100%;
+    display: flex;
+    font-weight: 600;
+    justify-content: center;
+}
+
+.footer-copyright-design {
+    width: 100%;
+    padding: 10px;
+    background: #eff3f8;
+    color: #000;
+    font-size: 12px;
+    text-align: right;
+}
+
+.footer-copyright-design a {
+    background-color: transparent;
+    color: #5e81ff;
+    text-decoration: none;
+    cursor: pointer;
+}

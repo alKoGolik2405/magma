@@ -1,0 +1,1078 @@
+.turnkey_SItem_glav img {
+    object-fit: cover;
+}
+.remBox {
+    height: 380px;
+    overflow: hidden;
+}
+.remBox.active {
+    height: auto;
+}
+@media only screen and (max-width: 1600px) {
+    .container {
+        width: 1400px;
+    }
+
+    .slider {
+        height: 700px;
+    }
+    .bg_img {
+        height: auto;
+    }
+
+    .slider_menu_lists {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 9%;
+        row-gap: 20px;
+    }
+    .slider_title {
+        top: 180px;
+    }
+
+    .sliderOption {
+        margin-top: 250px;
+    }
+    .sliderOption__item {
+        width: 25%;
+    }
+    .nashProekt-body_list_item-content {
+        min-width: 100%;
+    }
+
+    .sliderOption .container {
+        width: 90%;
+    }
+    .slider-arrow.next {
+        right: 0;
+    }
+    .slider-arrow.prev {
+        left: 0px;
+    }
+    .comment {
+        pointer-events: none;
+        left: unset;
+        right: 0px;
+    }
+    .comment::after {
+        left: unset;
+        right: 10px;
+    }
+    .news_item-title {
+        font-size: clamp(16px, 3vw, 24px);
+        line-height: 24px;
+        margin-top: 11px;
+    }
+    .gallery_span_title {
+        left: -944px;
+    }
+
+    //   katalog
+    .kompani_project {
+        width: 94%;
+        left: 3%;
+    }
+    .kompani {
+        & + .gallery {
+            margin-top: 50px;
+
+            .gallery_span_title {
+                left: -839px;
+            }
+        }
+    }
+}
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1429px) {
+    .footer-menu_contact {
+        padding: 0px;
+    }
+    .nashProekt-body_list_item-icon {
+        width: auto;
+        height: 100%;
+    }
+    .footer_menu_head {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container {
+        width: 1100px;
+    }
+    .gallery_span_title {
+        left: -648px;
+    }
+    .nashProekt-body_list_item:hover
+        .nashProekt-body_list_item-detailed {
+        height: 300px;
+        padding: 45px 20px;
+    }
+    .nashProekt-body_list_item-detailed > div {
+        gap: 0px;
+    }
+    .slider_menu_list {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .slider {
+        height: 560px;
+    }
+
+    //   katalog
+    .katalog_body-1_menu_check {
+        flex-wrap: wrap;
+    }
+    .katalog_body-1_item_info_stat {
+        text-wrap: nowrap;
+    }
+    .katalog_body-1_item_info {
+        gap: 5px;
+    }
+    .terms_list_item_text {
+        padding: 35px 30px;
+        justify-content: center;
+    }
+    .terms_bank_item img {
+        width: 90%;
+        height: auto;
+    }
+    .kontact_box_info {
+        width: 95%;
+    }
+    .kontact_box_info_item_title {
+        font-size: 24px;
+    }
+    .kvartir_planirov {
+        height: auto;
+    }
+    .kvartir_gallari {
+        justify-content: center;
+    }
+
+    .news_list {
+        grid-template-columns: 1fr 1fr;
+    }
+    .remBox {
+        height: 240px;
+    }
+}
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1200px) {
+    .objekts_content {
+        margin: 50px 0px;
+    }
+    .footer_nav a img {
+        margin-left: 0px;
+    }
+    .objekts_content-list_item {
+        padding: 10px 20px;
+    }
+    .nashProekt-body_list_item-fon {
+        width: 100%;
+        height: 230px;
+    }
+    .footer_menu {
+        background: var(--f);
+        padding: 0px 10px;
+    }
+    .objekts_content-list_item {
+        padding: 10px 20px;
+    }
+    .header_tel {
+        font-size: clamp(12px, 1vw + 3px, 17px);
+    }
+    .container {
+        width: 1000px;
+    }
+
+    .sliderOption__item {
+        width: 30%;
+    }
+    .gallery_span_title {
+        left: -628px;
+        font-size: 25px;
+    }
+    .news_list {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    //   katalog
+    .katalog {
+        &_body-2 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 99999;
+            height: max-content;
+            width: 0%;
+            padding: 0;
+            overflow: hidden;
+            transition: 300ms;
+        }
+        &_sort {
+            display: flex;
+            align-items: center;
+            width: min-content;
+
+            padding: 30px 0px;
+            cursor: pointer;
+            transition: 300ms;
+            &_exit {
+                display: block;
+                color: red;
+                padding: 30px 0px;
+                cursor: pointer;
+                transition: 300ms;
+                max-width: min-content;
+                text-wrap: nowrap;
+                &:hover {
+                    transform: scale(1.2);
+                }
+            }
+            &:hover {
+                transform: scale(1.2);
+            }
+        }
+        &_body-2.media {
+            width: 100%;
+            padding: 25px;
+            // min-height: 100%;
+            height: 100%;
+            overflow: hidden;
+
+            
+        }
+        &_body {
+            display: block;
+            padding: 30px 0px;
+
+
+            &-2{
+                &_box:last-child {
+                    height: 100%;
+                    overflow-y: scroll;
+                }
+    
+                &__menu_item:last-child {
+                    height: 70%;
+                    overflow-y: scroll;
+                    padding: 35px 0;
+                }
+            }
+        }
+    }
+    .jk_gallari {
+        gap: 9px;
+    }
+    .terms_list_item_text {
+        padding: 30px 20px;
+    }
+    .kompani {
+        min-height: 700px;
+    }
+    .kompani > .container {
+        height: 700px;
+    }
+    .kompani_project_item img {
+        width: 100px;
+        height: auto;
+    }
+    .kompani_project {
+        bottom: -14%;
+        padding: 22px;
+        gap: 6px;
+    }
+    .kompani_project_text {
+        font-size: 18px;
+        line-height: 24px;
+    }
+    .kompani_info_bloc {
+        gap: 43px;
+        flex-direction: column-reverse;
+    }
+    .kompani_info_bloc:nth-child(3) {
+        flex-direction: column;
+    }
+    .kompani_visot_scale {
+        padding-left: 141px;
+    }
+    .kompani_info_bloc span {
+        width: fit-content;
+    }
+    .kontact_way {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    .ht_box {
+        display: flex;
+        flex-direction: column;
+        gap: 0px;
+    }
+}
+
+@media only screen and (max-width: 1029px) {
+    .slider_menu_list {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        width: 100%;
+    }
+    .nashProekt-body_list {
+        width: 100%;
+    }
+    .container {
+        width: 900px;
+    }
+    .sliderOption {
+        margin-bottom: 0px;
+    }
+    .nashProekt-body {
+        flex-direction: column;
+    }
+    .gallery_span_title {
+        left: -579px;
+        font-size: 22px;
+    }
+
+    .gallery {
+        margin-bottom: 60px;
+        height: 60vh;
+    }
+    .gallery_bloc_menu h3 {
+        font-size: 13px;
+        padding: 20px 35px 24px 16px;
+    }
+
+    .sliderOption__item {
+        width: 27%;
+    }
+    .footer .container {
+        grid-template-columns: 1fr 1fr 2fr;
+    }
+
+    .katalog_body-2__menu_item_planirovka.active {
+        height: auto;
+        padding: 25px 0px !important;
+        overflow: visible;
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 14px;
+        column-gap: 14px;
+        /* border: 2px solid; */
+    }
+    .katalog_body-2__menu_item_planirovka_items {
+        justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
+        position: relative;
+        padding-bottom: 10px;
+        height: 20px;
+        width: auto;
+        padding: 20px;
+        border: 2px solid #c3c3c3;
+        border-radius: 9px;
+    }
+    .footer_menu_head {
+        flex-wrap: wrap;
+    }
+    .footer details {
+        height: 55px;
+        width: 100%;
+    }
+    .kompani_visot_scale {
+        padding-left: 242px;
+    }
+    .kontact_box_info {
+        display: flex;
+        flex-direction: row;
+        gap: 13px;
+        width: 100%;
+        align-items: flex-start;
+        margin: 20px 0px;
+    }
+    .kontact_box {
+        grid-template-columns: 1fr;
+        padding: 10px 0px;
+    }
+    .kontact .link {
+        font-size: 17px;
+    }
+    .kontact_box .tel {
+        width: 30px;
+        height: 30px;
+    }
+    .kontact_box .tel img {
+        width: 16px;
+        height: auto;
+    }
+    .kontact_box_map {
+        height: 500px;
+    }
+    .objekts-chess_content_planir_box_img,
+    .objekts-chess_content_planir_box img {
+        width: 30%;
+        height: auto;
+        cursor: pointer;
+        transition: 300ms;
+    }
+    .objekts-chess {
+        display: flex;
+        flex-direction: column;
+    }
+    .objekts_content-list_item {
+        padding: 10px 10px;
+    }
+
+    .kvartir .newsPre_popup_img img {
+        width: auto;
+        height: auto;
+        max-width: 106%;
+    }
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width: 992px) {
+    .container {
+        width: 700px;
+    }
+    .header-list {
+        display: none;
+    }
+    .header_tel {
+        // display: none;
+    }
+    .header_menu {
+        display: block;
+    }
+    .header .footer_nav {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(0px, 1vh, 15px);
+        width: auto;
+        padding: 0px 50px;
+        /* padding-top: 30px; */
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    .sliderOption .container {
+        height: 290px;
+    }
+    .slider-arrow {
+        top: 68%;
+    }
+    .slider_menu_list_item {
+        width: 40px;
+        height: 40px;
+    }
+
+    .slider_menu_list_item img {
+        height: 24px;
+        width: auto;
+    }
+    .gallery_span_title {
+        left: -387px;
+        font-size: 3vw;
+        line-height: 100%;
+    }
+    .footer .container {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+    .footer_nav {
+        align-items: center;
+    }
+    .footer a {
+        font-size: clamp(3vw, 2vb, 22px);
+        text-align: center;
+        line-height: 100%;
+    }
+    .footer {
+        background: var(--fonSB);
+    }
+
+    .footer_boxContent {
+        padding: 26px 0px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer_menu {
+        background: none;
+    }
+    .slider_menu_list_item:hover .comment {
+        background: var(--f);
+    }
+    .comment::after {
+        border-top: 15px solid var(--f);
+    }
+    .footer_menu {
+        padding: 0px 50px;
+    }
+
+    .slider_title {
+        top: 130px;
+        height: min-content;
+    }
+    .slider_title button {
+        display: none;
+    }
+    .slider_title_text_mini {
+        line-height: 100%;
+    }
+    h1,
+    .h1 {
+        line-height: 100%;
+    }
+
+    .nashProekt-body_list_item-local2 {
+        font-size: 2vw;
+    }
+    .nashProekt-body_list_item-detailed_info_box.time
+        p:nth-child(1),
+    .nashProekt-body_list_item-detailed_info_box.time p b {
+        font-size: 4vw;
+        line-height: 100%;
+    }
+
+    .news_item-title {
+        line-height: 100%;
+    }
+    .news_item-miniText {
+        line-height: 100%;
+    }
+    .footer .button {
+        margin-left: inherit;
+    }
+    .bg_img {
+        right: 108px;
+    }
+    .nashProekt-body_list {
+        height: 720px;
+    }
+    .kvartir_info {
+        margin-left: 0px;
+        grid-column: 1 / span 2;
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        align-content: center;
+        height: 50%;
+        column-gap: 20%;
+    }
+    .kvartir_planirov_box + div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .kvartir_body {
+        display: flex;
+        flex-direction: column;
+    }
+    .objekts-chess_content_planir_box_img,
+    .objekts-chess_content_planir_box img {
+        width: 100%;
+        height: auto;
+        cursor: pointer;
+        transition: 300ms;
+    }
+}
+@media only screen and (max-width: 780px) {
+    .container {
+        width: 600px;
+    }
+    .objekts-chess_grid {
+        padding: 5px;
+        overflow: auto;
+    }
+    .nashProekt-body_list_item-detailed .button {
+        margin: 28px 0px 20px 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .gallery_bloc_menu .container {
+        display: flex;
+        flex-direction: column;
+    }
+    .objekts_content-list_home_item {
+        font-size: 12px;
+        text-wrap: nowrap;
+    }
+    .objekts_content-list_item {
+        gap: 0px;
+        flex-direction: column;
+    }
+    .gallery_bloc_menu h3 {
+        padding: 11px 23px 11px 16px;
+        border: none;
+    }
+    .gallery_span_title {
+        left: -196px;
+        top: 20px;
+        font-size: 3vw;
+        line-height: 100%;
+    }
+    details {
+        height: 40px;
+    }
+    .nashProekt-body_list {
+        height: 698px;
+    }
+    .footer_menu {
+        padding: 0px;
+    }
+    .header_menu_list {
+        flex-wrap: nowrap;
+        gap: 0px;
+    }
+    .footer_nav a {
+        text-align: center !important;
+    }
+    .katalog_body-1_items {
+        grid-template-columns: repeat(1, 3fr);
+    }
+    .katalog_body-2__menu_item_planirovka.okno.active {
+        height: 405px;
+    }
+    .kvartir_body {
+        grid-template-columns: 1fr;
+    }
+    .jk_age,
+    .jk_month {
+        flex-wrap: wrap;
+    }
+    .motionBild_menu {
+        flex-wrap: wrap;
+    }
+    .terms_list {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .terms_bank_box {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 14px;
+    }
+    .kompani_project_items {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .kompani_project_item {
+        display: flex;
+        justify-content: center;
+        gap: 7px;
+        width: 100%;
+    }
+    .kompani_project_item img {
+        width: 29%;
+        height: auto;
+    }
+    .kompani {
+        background-position-x: center;
+    }
+    .kompani_info {
+        padding-top: 3px;
+    }
+    .kompani_info_bloc div {
+        padding: 0;
+    }
+    .kompani_project_item div {
+        text-align: center;
+    }
+    .kompani_info_bloc img {
+        max-height: none;
+        height: auto;
+        width: 100%;
+    }
+    .kompani_vakan_content {
+        padding: 40px 55px;
+        background: linear-gradient(
+            180deg,
+            #ffffff 30.25%,
+            rgba(255, 255, 255, 0) 100%
+        );
+        width: 100%;
+        min-height: var(--higtBlok);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .kompani_vakan {
+        --higtBlok: 200px;
+    }
+    .kompani_visot_content_item.active {
+        width: 100%;
+    }
+    .kompani_visot_content_item {
+        grid-template-columns: 1fr;
+        width: 0px;
+        gap: 50px;
+        opacity: 0;
+        height: 596px;
+    }
+    .kompani_visot_content {
+        height: 700px;
+        padding-top: 160px;
+    }
+    .kompani_info_bloc span {
+        width: 80%;
+    }
+    .kontact_box_info {
+        flex-direction: column;
+    }
+    .kontact_box_info_item_title {
+        padding: 0px;
+    }
+    .kontact_way_item {
+        grid-template-columns: 1fr;
+    }
+    .sliderOption__item {
+        width: 30%;
+    }
+    .sliderOption .container {
+        height: 316px;
+    }
+
+    .objekts-chess {
+        display: flex;
+        flex-direction: column;
+    }
+    .objekts_content-opis {
+        gap: 5px;
+        padding: 13px;
+        flex-direction: column;
+    }
+    .kompani_project_text {
+        font-size: 15px;
+        line-height: 100%;
+    }
+    .kompani_project {
+        width: 100%;
+        left: 0%;
+        padding: 17px;
+    }
+    .kompani_project_item img {
+        width: 21%;
+        height: auto;
+    }
+    .kompani_info_b p {
+        margin: 20px 0px;
+        max-width: 100%;
+    }
+    .infoTerms {
+        flex-direction: column;
+    }
+    .termsText {
+        width: 100%;
+    }
+    .termButton {
+        width: 100%;
+    }
+    .terms_bank_item {
+        padding: 20px;
+    }
+    .button {
+        padding: 12px;
+    }
+    .jk_gallari {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width: 640px) {
+    .container {
+        width: 475px;
+    }
+    .objekts_content-list_item b {
+        display: none;
+    }
+    details[open] summary:before {
+        width: 96vw;
+    }
+    .newsPre_popup_img {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .newsPre_popup_img img {
+        width: auto;
+        height: auto;
+        max-width: 100%;
+    }
+    .close-container {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        margin: auto;
+        width: 50px;
+        height: 50px;
+        cursor: pointer;
+    }
+
+
+    .newsPre_popup.active {
+        width: 100%;
+        padding: 10px;
+    }
+    .newsPre_popup_swiper {
+        background: var(--sinBleac);
+        width: 100%;
+        height: 100%;
+        cursor: pointer;
+        transition: 300ms;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 20px;
+    }
+    .newsPre_popup .container {
+        display: grid;
+        grid-template-columns: 0fr 4fr 0fr;
+        gap: 30px;
+        background: var(--sinBleac);
+        border-radius: 15px;
+        overflow: hidden;
+        position: relative;
+    }
+    #bron .bron_body {
+        display: flex;
+        flex-direction: column;
+    }
+    .fosKontact_body {
+        background: #fff;
+        padding: 42px 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+    }
+    .fosKontact_body_title {
+        font-size: 20px;
+        line-height: 100%;
+        margin-bottom: 0px;
+    }
+    .kvartir_planirov {
+        width: auto;
+        max-height: 200px !important;
+    }
+    .kvartir_planirov_box {
+        img {
+            max-height: 320px;
+            // width:0;
+        }
+    }
+    .kvartir_planirov_box-item.active {
+        max-width: 370px;
+    }
+    .titleBlockRoom {
+        flex-direction: column;
+    }
+    .newsPre_imgB {
+        height: auto;
+        border-radius: 20px;
+        margin: 30px 0;
+        max-height: max-content;
+        width: 100%;
+    }
+    .newsPre_text p {
+        width: 100%;
+        text-align: justify;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .ht {
+        font-size: 16px;
+    }
+    .bg_img {
+        right: 0px;
+        width: 77%;
+        margin: auto;
+    }
+    .slider {
+        height: 100vh;
+    }
+    button.button.bronFos {
+        // display: none;
+    }
+
+    .kvartir_planirov_chek.active {
+        width: 100%;
+    }
+    .turnkey_slider_arrow {
+        display: none !important;
+    }
+
+    .turnkey_SItem {
+        width: 340px !important;
+        min-width: 330px !important;
+    }
+    .bg_img {
+        right: 0px;
+        width: 100%;
+        margin: auto;
+    }
+    .header_tel {
+        font-size: clamp(21px, 2vw, 21px);
+    }
+    .objekts_content-list_item b {
+        display: none;
+    }
+    .objekts_content-list_item {
+        padding: 10px 10px;
+    }
+    .objekts_content-opis {
+        display: flex;
+        gap: 5px;
+    }
+    .objekts-chess_content {
+        margin-top: 0px;
+        padding: 0px 20px;
+    }
+    .objekts_content-list_home {
+        gap: 13px;
+        padding: 20px;
+        justify-content: flex-start;
+        margin: 10px 0px;
+        flex-direction: column;
+    }
+    .objekts-chess_grid__items {
+        gap: 5px;
+    }
+
+    .objekts-chess_grid__items_product {
+        width: 30px;
+        height: 30px;
+    }
+
+    .container {
+        width: 95%;
+        margin: 0px auto;
+    }
+    .slideButton {
+        width: 15%;
+        height: 5px;
+        border-radius: 10px;
+    }
+    .slideButton::after {
+        border-radius: 10px;
+    }
+    .sliderOption {
+        margin-top: 495px;
+    }
+    .sliderOption .container {
+        height: 180px;
+    }
+
+    .sliderOption__item {
+        width: 39%;
+        height: 97%;
+    }
+    .sliderOption .container {
+        height: 210px;
+    }
+    .slider-arrow {
+        top: 60%;
+    }
+    .nashProekt-body_list_item-local:nth-child(3) {
+        display: none;
+    }
+    .nashProekt-body_list_item-fon {
+        height: 190px;
+    }
+    .news_list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .nashProekt-body_list_item-detailed_info_box.time
+        p:nth-child(1),
+    .nashProekt-body_list_item-detailed_info_box.time p b {
+        font-size: 3vw;
+    }
+    .ani-4 {
+        transform: translateX(-30px);
+    }
+    .ani-2 {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+    .nashProekt-body_list_item-detailed_info_box.time
+        p:nth-child(2) {
+        font-size: clamp(16px, 2vh, 42px);
+        line-height: 33px;
+    }
+    .news_item-foterBlock {
+        display: grid;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        grid-template-columns: 3fr 2fr 1fr;
+    }
+    .footer .slider_menu_list {
+        width: 100%;
+    }
+    .header {
+        height: 60px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 99999;
+        width: 100%;
+        transition: 300ms;
+        margin: 20px 0px;
+        padding: 0;
+    }
+    .header_logo {
+        width: auto;
+        height: 60px;
+    }
+    .header.scrol {
+        height: 60px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 99999;
+        width: 100%;
+        transition: 300ms;
+        margin: 0px;
+    }
+    .nashProekt-body_list {
+        width: 100%;
+    }
+    .kompani_info h2 {
+        margin-top: 50px;
+    }
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 375px) {
+}
+
+/*==========  Mobile First Method  ==========*/
+
+/* Custom, iPhone Retina */
+@media only screen and (min-width: 320px) {
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (min-width: 480px) {
+}
+
+/* Small Devices, Tablets */
+@media only screen and (min-width: 768px) {
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (min-width: 992px) {
+}
+
+/* Large Devices, Wide Screens */
+@media only screen and (min-width: 1200px) {
+}

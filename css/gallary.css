@@ -1,0 +1,119 @@
+.gallery {
+    margin-bottom: 60px;
+    height: 90vh;
+    position: relative;
+}
+.gallery_bloc{
+    height: 100%;
+
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    transition: 300ms;
+    background-color: #a1a4aa;
+}
+.gallery_fon_img_bloc {
+    all: inherit;
+    position: absolute;
+    transition: 1000ms;
+    z-index: 0;
+    opacity: 0;
+}
+.gallery_fon_img_bloc.active {
+z-index: 1;
+opacity: 1;
+transition: 1200ms;
+
+}
+#gallari_1-img{
+    background-image: url(/img/gallery/1.1.jpg);
+}
+#gallari_2-img{
+    background-image: url(/img/gallery/2.1.jpg);
+}
+#gallari_3-img{
+    background-image: url(/img/gallery/3.1.jpg);
+}
+#gallari_4-img{
+    background-image: url(/img/gallery/4.1.jpg);
+}
+.gallery_bloc_content{
+    position: relative;
+    width: 100%;
+    z-index: 3;
+}
+.gallery_bloc_content .button{
+    position: absolute;
+    right: 0;
+    top: 45%;
+    transition: 300ms;
+}
+
+
+.gallery_bloc_content .button:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 2px 6px #00000061;
+}
+.gallery_span_title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 33px;
+    letter-spacing: 0em;
+    text-align: left;
+    margin-left: 20px;
+    margin-bottom: 38px;
+    color: var(--f);
+    background: var(--blac);
+    padding: 15px;
+    position: relative;
+    left: -1152px;
+    top: 0;
+    text-align: right;
+}
+.gallery_bloc_content h2{
+    margin-left: 20px;
+    font-size: clamp(37px, 3vh,67px);
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--f);
+    transition: 300ms;
+
+}
+.gallery_bloc_menu{
+    margin-top: 20px;
+    width: 100%;
+    background: linear-gradient(90.33deg, rgba(4, 11, 26, 0.4) 0.16%, rgba(4, 11, 26, 0) 92.16%);
+
+}
+.gallery_bloc_menu .container{
+    display: flex;
+}
+.gallery_bloc_menu h3{
+    font-size: clamp(12px,2vw,22px);
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--f);
+    padding: 20px 60px 50px 20px;
+    cursor: pointer;
+    border-left: 2px solid #ffffff73;
+    border-top: none;
+    border-bottom: none;
+}
+.gallery_bloc_menu h3 span{
+    color: var(--f);
+
+}
+
+.gallery_bloc_menu h3:hover{
+    background: linear-gradient(90.33deg, rgba(4, 11, 26, 0.4) 3.16%, rgba(4, 11, 26, 0) 89.16%);
+}
+.gallery_bloc_menu h3:first-child{
+    border: none;
+}

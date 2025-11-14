@@ -1,0 +1,13 @@
+DefaultLanguage ru
+AddDefaultCharset utf-8
+
+RewriteEngine on
+Options +FollowSymlinks
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*) /?%{QUERY_STRING}
+
+RewriteCond %{REQUEST_URI} ^/objekts/leninskiy_rayon1
+RewriteRule ^.*$ https://magmasimbirsk.ru/ [R=301,L]
+
+
